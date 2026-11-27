@@ -7,9 +7,9 @@
 window.SITE_CONTENT = {
   defaultLanguage: "en", // 可改为 "zh"，让首次访问默认显示中文。
   profile: {
-    name: "", // 填写你希望公开展示的姓名；留空时不显示姓名。
+    name: "Miaoyang Yuan", // 填写你希望公开展示的姓名；留空时不显示姓名。
     domain: "ai4geophysics.my",
-    email: "", // 不需要购买域名邮箱；可以填已有邮箱，也可以保持空白。
+    email: "myuan5@slb.com", // 不需要购买域名邮箱；可以填已有邮箱，也可以保持空白。
     github: "", // 例如 https://github.com/你的用户名
     scholar: "", // Google Scholar 个人主页完整网址，可留空。
     orcid: "", // ORCID 完整网址，可留空。
