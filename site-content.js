@@ -9,7 +9,7 @@ window.SITE_CONTENT = {
   profile: {
     name: "Miaoyang Yuan", // 填写你希望公开展示的姓名；留空时不显示姓名。
     domain: "ai4geophysics.my",
-    email: "myuan5@slb.com", // 不需要购买域名邮箱；可以填已有邮箱，也可以保持空白。
+    email: "yuanmy2318@gmail.com", // 不需要购买域名邮箱；可以填已有邮箱，也可以保持空白。
     github: "", // 例如 https://github.com/你的用户名
     scholar: "", // Google Scholar 个人主页完整网址，可留空。
     orcid: "", // ORCID 完整网址，可留空。
